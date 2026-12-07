@@ -22,6 +22,7 @@ fi
 cat $teste | gawk '{print tolower($0)}' | sed 's/[^a-záàâãéêíóôõúçü]/ /g' | sed 's/[ªº]/ /g' | tr ' ' '\n' | grep -v '^$' > resultados/palavras_teste.txt
 
 # 2. Simulação: o primeiro ficheiro é o dicionário, o segundo são as palavras
+echo "Dicionário: $dicionario"
 gawk '
 NR==FNR{abr[$2]=$1}
 NR!=FNR{
@@ -35,7 +36,6 @@ abrev+=length($1)
 }
 }
 END{
-print "Dicionario:", FILENAME
 print "Palavras do texto:", total
 print "Palavras substituidas:", subst
 print "Caracteres originais:", orig

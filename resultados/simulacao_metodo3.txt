@@ -1,0 +1,6 @@
+Dicionário: resultados/abreviaturas_metodo3.txt
+Palavras do texto: 18077
+Palavras substituidas: 8223
+Caracteres originais: 91142
+Caracteres apos substituicao: 65601
+Poupanca: 28.02%

@@ -1,0 +1,6 @@
+Dicionário: resultados/abreviaturas_contracao.txt
+Palavras do texto: 18077
+Palavras substituidas: 7219
+Caracteres originais: 91142
+Caracteres apos substituicao: 69780
+Poupanca: 23.44%

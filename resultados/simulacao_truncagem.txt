@@ -1,0 +1,6 @@
+Dicionário: resultados/abreviaturas_truncagem.txt
+Palavras do texto: 18077
+Palavras substituidas: 7544
+Caracteres originais: 91142
+Caracteres apos substituicao: 66728
+Poupanca: 26.79%
